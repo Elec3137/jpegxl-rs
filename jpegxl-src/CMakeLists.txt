@@ -45,6 +45,7 @@ if(JPEGXL_RS_SANITIZER)
 endif()
 
 add_compile_options("-no-pie")
+add_link_options("-fno-pie")
 
 add_subdirectory("${LIBJXL_SOURCE_DIR}" libjxl)
 

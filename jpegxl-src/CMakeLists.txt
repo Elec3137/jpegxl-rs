@@ -44,6 +44,8 @@ if(JPEGXL_RS_SANITIZER)
     endif()
 endif()
 
+add_compile_options("-no-pie")
+
 add_subdirectory("${LIBJXL_SOURCE_DIR}" libjxl)
 
 if(JPEGXL_RS_SANITIZER STREQUAL "address" AND NOT MSVC)
